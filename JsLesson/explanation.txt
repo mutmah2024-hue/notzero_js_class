@@ -1,0 +1,51 @@
+javascript is the language of the web, makes websites dynamic 
+//it can change html content
+//can chane the css
+//its intepreted code is run line-by-line
+//dynamically typed 
+//single threaded 
+
+// javascript syntax
+
+// window.alert("my first javascript project")
+
+// consoles is a place where prorammers can see information about their code 
+
+console.log("hello world")
+
+//reserved keywords are words javascript has already taken for its own use ,words javascript use internally
+// words like console ,and windows 
+
+//data types 
+data type tells javascript what type of data a value is ,all the values are rouped into cateories called data types 
+
+Available data types
+
+there are primitive data types and non primitive datatypes
+
+primitive has just one value 
+
+reference holds more than one value 
+
+primitive;
+string
+number 
+boolean - answer question 
+
+
+//variable naming conventions 
+//dont use a keyword
+//start with letter ,_ or $ 
+//no spaces 
+//use somethin understandable 
+
+//Syntax is a set of rules for writing  a prorammin language //e. parenthesis in console.log(),misplet keyword, putting string, in qoutes
+
+//operators are symbols that perform specific actions on your code 
+
+types of operators
+arithmtic 
+
+assinment operators
+comparison operators
+loical operators 

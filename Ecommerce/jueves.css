@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body.dark{
+  background-color: black;
+  color: white;
+}
+body.dark .cards{
+  background-color: gray;
+  color: black;
+}
+.shop {
+  width: 70%;
+  margin: auto;
+  margin-top: 50px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+}
+.productcart {
+  width: 40%;
+  height: 100%;
+  position: fixed;
+  background-color: gray;
+  right: -1050px;
+  top: 0;
+  transition: 0.7s;
+}
+.productcart.active {
+  right: 0;
+}
+.checkout {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  width: 100%;
+  height: 40px;
+}
+.checkout .total {
+  background-color: yellow;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.checkout .close {
+  background-color: black;
+  width: 50%;
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+.productcards {
+    margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.cards{
+    border: 1px solid rgb(196, 189, 189);
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    transition: all 0.25s ease-in-out;
+}
+.cards:hover{
+     transform: translateY(-5px)
+}
+.cards img {
+  width: 100%;
+  border-radius: 10px;
+}
+.cards .title{
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cards .price{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+.cards .btn{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-weight: 500;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 5px;
+    padding: 5px;
+    border-radius: 5px;
+}
+.shopping{
+    position: relative;
+}
+.shopping span{
+    background-color: red;
+    border-radius: 50%;
+    padding: 4px;
+    position: absolute;
+    top: 0;
+    right: 0;
+
+}
