@@ -64,15 +64,47 @@ for (let index = 0; index < products.length; index++) {
 
 const btn = document.querySelectorAll(".btn")
 
+const cartitems = document.querySelector(".cartitems")
+const total = document.querySelector(".total")
+function renderCart() {
+  cartitems.innerHTML = ''
+
+  for (let index = 0; index < productcart.length; index++) {
+    const items= productcart[index];
+    const newdiv = document.createElement("div")
+    newdiv.classList.add("cart-items")
+
+    newdiv.innerHTML = `
+    <img src="${items.img}">
+
+    `
+  }
+}
+
+const cards = []
+
 for (let index = 0; index < btn.length; index++) {
     const button = btn[index];
 
 
-    button.addEventListener("click", function () {
+    button.addEventListener("click", function (e) {
         const quantity = document.querySelector(".quantity")
         let x = Number(quantity.textContent)
         x++
         quantity.textContent = x
+
+
+        const cards = e.target.closest(".cards")
+        const img = cards.querySelector("img").getAttribute("src")
+        const title = cards.querySelector(".title").textContent
+        const price = cards.querySelector(".price").textContent
+
+        let sum = Number(total.textContent)
+        sum = sum + Number(price)
+
+
+        renderCart()
+        
     })
     
 }

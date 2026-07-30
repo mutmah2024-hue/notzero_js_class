@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+.main{
+    background-color: white;
+    border: 1px solid gray;
+    box-shadow: 0px 5px 20px;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    justify-self: center;
+    margin: 20px;
+    padding: 30px;
+    
+}
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+  }
+h1 {
+    background: rgb(5, 60, 5);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 22px;
+    margin-bottom: 25px;
+  /* }
+    color: rgb(5, 60, 5); */
+}
+  input[type="text"], input[type="tel"], input[type="search"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+.upinput{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+input{
+    width: 150px;
+    height: 30px;
+}
+.addBtn{
+    background-color: rgb(5, 60, 5);
+     margin-top: 15px;
+    padding: 10px 15px;
+    font-size: 16px;
+    /* background-color: #000000; */
+    color: white;
+    border: none;
+    /* border-radius: 5px; */
+    cursor: pointer;
+    border-radius: 10px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;  
+}
+ th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+  }
+   th {
+    background-color: #f2f2f2;
+  }
+.delete-btn {
+    background-color: rgb(5, 60, 5);
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: rgba(5, 60, 5, 0.393);
+
+
+}
+
+.getAllStu{
+    background-color: rgb(5, 60, 5);
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-size: 16px;
+    /* background-color: #000000; */
+    color: white;
+    border: none;
+    /* border-radius: 5px; */
+    cursor: pointer;
+    border-radius: 10px;
+}
